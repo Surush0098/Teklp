@@ -7648,3 +7648,4 @@ https://www.zoomit.ir/engineering/473349-deepsea-challenger-titan-engineering-fe
 https://www.zoomit.ir/fundamental-science/473149-why-water-and-glass-are-transparent/|راز شفافیت آب و شیشه چیست؟
 https://www.zoomit.ir/appliances/473319-samsung-bespoke-ai-refrigerator-2027/|یخچال هوشمند جدید سامسونگ مواد غذایی داخل خود را شناسایی می‌کند
 https://www.zoomit.ir/car/473322-gac-aion-ray-7-emb-launch/|خداحافظی با ترمز هیدرولیکی؛ فناوری پیشرفته هواوی به خودرویی نسبتا اقتصادی رسید
+https://www.zoomit.ir/security/473362-israeli-candiru-wechat-spyware/|کشف جاسوس‌افزار اسرائیلی که بدون حتی یک کلیک به پیام‌رسان وی‌چت نفوذ می‌کرد
