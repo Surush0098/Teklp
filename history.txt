@@ -7662,3 +7662,4 @@ https://www.zoomit.ir/processor/473328-intel-nova-lake-benchmarks-leak/|بنچم
 https://www.zoomit.ir/health-medical/473355-moderna-merck-bladder-cancer-vaccine-trial/|موفقیت تازه‌ واکسن سرطان مدرنا، ۲۰ میلیارد دلار به ارزش این شرکت افزود
 https://www.zoomit.ir/wearables/473252-seiko-star-time-moment-watch/|این ساعت مچی عجیب، زمان را بدون عقربه نمایش می‌دهد
 https://www.zoomit.ir/human-science/473404-neanderthal-cannibalism-ritual-evidence-france/|نئاندرتال‌ها گوشت را از بدن مردگانشان جدا می‌کردند؛ اما هم‌نوع‌خوار نبودند
+https://www.zoomit.ir/ai-articles/473409-google-gemini-helium-ai-model/|هوش مصنوعی «جمنای هلیوم» گوگل از راه رسید؛ جانشین «هیدروژن» با پنج سطح استدلال
