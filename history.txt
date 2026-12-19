@@ -7687,3 +7687,4 @@ https://www.zoomit.ir/iran-news/473462-iran-kahroba-daily-payment-limit/|سقف 
 https://www.zoomit.ir/human-science/473389-climate-stalled-early-human-migration-arabia/|گروهی از انسان‌ها صدهزار سال پیش با ترک آفریقا به عربستان رسیدند؛ اما ناگهان ناپدید شدند
 https://www.zoomit.ir/ai-articles/473327-magpie-open-source-unified-ai-gateway/|خداحافظی با حصارهای هوش مصنوعی؛ پروژه‌ای متن‌باز برای یکپارچه کردن ChatGPT و Claude
 https://www.zoomit.ir/iran-news/473447-shatel-mobile-yalda-1405-discounts/|شاتل‌موبایل جزئیات جشنواره‌ی یلدای ۱۴۰۵ و فروش اقساطی را اعلام کرد
+https://www.zoomit.ir/human-science/473460-educational-ai-chatbots-teen-cognitive-performance/|چت‌بات‌های آموزشی به یادگیری نوجوانان آسیب می‌زنند
