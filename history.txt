@@ -7718,3 +7718,4 @@ https://www.zoomit.ir/ai-articles/473459-huawei-asks-clients-bring-hbm/|بحرا
 https://www.zoomit.ir/human-science/473390-possible-viking-ship-buried-cuba-beach/|معمای کشتی مرموز کوبا؛ آیا وایکینگ‌ها ۵۰۰ سال پیش از کلمب به کارائیب رسیده بودند؟
 https://www.zoomit.ir/tech/473434-fast-charging-cheap-synthetic-graphite/|رؤیای شارژ باتری در ۴ دقیقه با کشف جدید دانشمندان دست‌یافتنی‌تر شد
 https://www.zoomit.ir/ai-articles/473467-mistral-5-flash-nano-released/|جنگ مدل‌های زبانی؛ Mistral AI در پلتفرم Arena رتبه اول را از OpenAI ربود
+https://www.zoomit.ir/ai-articles/473465-microsoft-copilot-growth-slows-sharply/|مایکروسافت حتی با اشتراک یک دلاری کوپایلت برای جذب مشتری به مشکل خورده است
