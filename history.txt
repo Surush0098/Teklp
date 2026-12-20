@@ -7711,3 +7711,4 @@ https://www.zoomit.ir/ai-articles/473451-openai-researchers-ai-decisions-codex/|
 https://www.zoomit.ir/iran-news/473511-central-bank-hesam-system-address/|آدرس سامانه حسام بانک مرکزی تغییر کرد
 https://www.zoomit.ir/ai-articles/473457-robinhood-enables-grok-automated-trading/|گراک از ChatGPT یک قدم فراتر رفت؛ معامله در بازارهای مالی بدون تأیید انسان
 https://www.zoomit.ir/ai-articles/473455-ai-us-law-logical-contradictions/|هوش مصنوعی هزاران تناقض در قوانین آمریکا پیدا کرد؛ پس چرا نمی‌تواند جای قاضی را بگیرد؟
+https://www.zoomit.ir/security/473454-state-department-cybersecurity-systems-offline/|وزارت خارجه آمریکا در پی حادثه امنیتی مشکوک، بخشی از سیستم‌هایش را خاموش کرد
