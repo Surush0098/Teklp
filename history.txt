@@ -7700,3 +7700,4 @@ https://www.zoomit.ir/security/473423-govee-smart-home-security-flaws/|یک نق
 https://www.zoomit.ir/ai-articles/473422-meta-muse-ai-ad-targeting/|چت‌هایتان با هوش مصنوعی متا ممکن است به تبلیغات اینستاگرام تبدیل شوند
 https://www.zoomit.ir/cryptocurrency/473425-binance-restricts-kucoin-transactions/|بایننس به‌دنبال تحریم‌های اروپا، انتقال رمزارز به کوکوین را ممنوع کرد
 https://www.zoomit.ir/business/473424-ftc-doj-antitrust-reverse-acquihires/|آمریکا به‌دنبال بستن راه فرار غول‌های فناوری از قوانین ضدانحصار است
+https://www.zoomit.ir/pr/473498-xrp-spot-etf-impact-price/|تاثیر ETFهای ریپل بر قیمت XRP؛ تحلیل سرمایه گذاری نهادی با نوبیتکس
