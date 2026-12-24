@@ -8,13 +8,19 @@ on:
 permissions:
   contents: write           # مجوز برای ذخیره فایل هیستوری
 
+# جلوگیری از اجرای هم‌زمان دو ران (علت push ناموفق و پست تکراری)
+concurrency:
+  group: news-bot
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: دریافت کدها
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: تنظیمات گیت
         run: |
@@ -22,7 +28,7 @@ jobs:
           git config --global user.email "bot@noreply.github.com"
 
       - name: نصب پایتون
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
