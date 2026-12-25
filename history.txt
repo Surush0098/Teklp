@@ -1,7 +1,3 @@
-https://www.zoomit.ir/car/465621-renault-keeps-physical-buttons/|خودروهای رنو به دکمه‌های فیزیکی وفادار می‌مانند
-https://www.zoomit.ir/software-news/465601-therac-25-software-bug-radiation-tragedy/|دستگاهی که قرار بود سرطان را درمان کند، بیماران را با خطای نرم‌افزاری کشت
-https://www.zoomit.ir/human-science/464964-christof-koch-brain-consciousness-theory/|راز تجربیات ذهنی ما؛ آیا ممکن است مغز اصلاً تولیدکننده آگاهی نباشد؟
-https://www.zoomit.ir/wearables/465647-nigerian-youth-builds-ai-glasses/|اختراع عینک هوشمندی که عصای سفید نابینایان را بازنشسته می‌کند
 https://www.zoomit.ir/car/465651-vw-new-sedan-id-era-china/|ارزان‌تر از ۲۰۷ با دریایی از آپشن‌ها؛ خودرو جدید فولکس‌واگن رونمایی شد
 https://www.zoomit.ir/fundamental-science/465419-glueball-particle-force-discovery/|کشف احتمالی «گلوبال» در چین؛ ذره‌ای عجیب که عمدتاً از گلوئون‌ها تشکیل شده است
 https://www.zoomit.ir/mobile/465670-wide-screen-foldables-leak/|گوشی‌سازان بزرگ جهان برای عرضه موبایل‌های تاشو عریض آماده می‌شوند
@@ -1998,3 +1994,7 @@ https://www.zoomit.ir/tech/473707-apple-california-teen-account-rules/|ساخت 
 https://www.zoomit.ir/car/473712-chery-icar-03t-crash-response/|تصادف شاسی‌بلند چری در جاده یخ‌زده؛ اصالت تصاویر زیر سؤال رفت
 https://www.zoomit.ir/space/473753-titan-methanimine-building-blocks-of-life/|کشف متیلن ایمین در جو تیتان؛ مولکولی که زمینه‌ساز تشکیل عناصر سازنده حیات است
 https://www.zoomit.ir/car/473713-huawei-aion-ray-7-guinness-record/|رکورد جدید گینس: این خودرو چینی با یک بار شارژ از ۹ شهر عبور می‌کند
+https://www.zoomit.ir/car/473719-audi-level-4-autobahn-testing/|بدون دست روی فرمان و بدون نگاه به جاده؛ آئودی فناوری خودران پیشرفته‌ای را آزمایش می‌کند
+https://www.zoomit.ir/health-medical/473532-brain-stimulation-vision-restoration-2027/|ایجاد توهم در مغز؛ تکنیک نوین پژوهشگران ایرانی برای بازآفرینی تجربه بینایی
+https://www.zoomit.ir/fundamental-science/473400-ai-discover-einstein-relativity-theory/|اگر اینشتین نظریه‌ نسبیت را کشف نمی‌کرد، آیا هوش مصنوعی این کار را انجام می‌داد؟
+https://www.zoomit.ir/ai-articles/473718-uk-judge-ai-complaints-guidance/|از قوانین ساختگی تا شکایت‌های طولانی؛ توصیه‌های یک قاضی برای استفاده درست از هوش مصنوعی
