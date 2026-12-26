@@ -2018,3 +2018,13 @@ https://www.producthunt.com/products/chatgpt|Sound Generation in ChatGPT and Cod
 https://huggingface.co/papers/2612.40749|What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast
 https://huggingface.co/papers/2612.37946|Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems
 https://www.producthunt.com/products/google|Google Flow Agent
+https://github.com/crispens/fanqiecli|crispens/fanqiecli
+https://github.com/cscsearching/ai-api-price-calculator|cscsearching/ai-api-price-calculator
+https://github.com/cl3m/swift-native|Show HN: Swift Native – iOS and Android apps in Swift with hot reload
+https://www.producthunt.com/products/polylane|Loglane
+https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/|How Google builds a data center supply chain AI platform with ADK and MCP
+https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/|Anthropic's "shadow company" of AI agents
+https://www.producthunt.com/products/google-flow|Google Flow Agent
+https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2|A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts
+https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe|Replying to a comment is much harder now 😖
+https://www.producthunt.com/products/clips-collect|Clips Collect
