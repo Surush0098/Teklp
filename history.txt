@@ -2009,3 +2009,12 @@ https://rejigged.app/|Show HN: Rejigged - New Designs from Technic sets you alre
 https://huggingface.co/papers/2612.41084|World2Code: Rethinking the Role of Video Diffusion in Code World Models
 https://huggingface.co/papers/2612.39025|Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work
 https://huggingface.co/papers/2612.34280|Language Models as Observers of Their Own Bias
+https://github.com/nexu-io/opentv|nexu-io/opentv
+https://github.com/xuliang2024/lowb|xuliang2024/lowb
+https://github.com/huizhi-ai/AI-IAM|huizhi-ai/AI-IAM
+https://pixelart.studio/|Show HN: Open-source Pixel Art games harness
+https://dev.to/axrisi/prompt-injection-in-ai-agents-pewdiepies-odysseus-rce-explained-4cpd|Prompt injection in AI agents: PewDiePie's Odysseus RCE explained
+https://www.producthunt.com/products/chatgpt|Sound Generation in ChatGPT and Codex
+https://huggingface.co/papers/2612.40749|What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast
+https://huggingface.co/papers/2612.37946|Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems
+https://www.producthunt.com/products/google|Google Flow Agent
