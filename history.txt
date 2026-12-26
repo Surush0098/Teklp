@@ -2028,3 +2028,8 @@ https://www.producthunt.com/products/google-flow|Google Flow Agent
 https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2|A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts
 https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe|Replying to a comment is much harder now 😖
 https://www.producthunt.com/products/clips-collect|Clips Collect
+https://github.com/TiElixir/blender-anything|TiElixir/blender-anything
+https://github.com/erfanzar/inferrax|erfanzar/inferrax
+https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f|Revision 0 Is Not an Address: A React Race in Browser Tools
+https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6|I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.
+https://huggingface.co/papers/2612.41229|Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites
