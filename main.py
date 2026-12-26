@@ -3,14 +3,16 @@ Teklp v2 — curated dev/AI finds for Soroush, replacing Zoomit news.
 
 Sources (all keyless, work from GitHub Actions):
   - GitHub Search API: newly created, fast-rising repos in profile topics
-  - Hacker News (Algolia API): recent stories matching profile keywords
-  - dev.to API: fresh articles in profile tags
-  - Product Hunt RSS: today's launches
-  - Hugging Face daily papers API
+  - Hacker News (Algolia API): only Show HN / GitHub-linked tool posts
+  - Reddit r/LocalLLaMA (best-effort)
+No Iranian sources at all (Soroush, 2026-12-26): .ir domains, Persian
+script, and Iran/Persian-targeted projects are blocked before scoring.
+dev.to articles, Hugging Face papers and Product Hunt launches were
+removed: they produced generic news/articles, not saved-post material.
 
 Pipeline: fetch -> dedupe vs history -> keyword prefilter -> Gemini batch
 scoring against Soroush's saved-posts profile -> top items (max 2/run,
-score >= 7) -> Persian post with image when available -> Telegram.
+score >= 8) -> Persian post with image when available -> Telegram.
 History is only written after a confirmed Telegram send (or a confirmed
 rejection by scoring), and pushed once at the end with rebase retries.
 
@@ -45,7 +47,7 @@ HISTORY_FILE = "history.txt"
 HISTORY_MAX_LINES = 3000
 TELEGRAM_CAPTION_LIMIT = 1024
 MAX_POSTS_PER_RUN = 2
-SCORE_THRESHOLD = 7
+SCORE_THRESHOLD = 8
 MAX_CANDIDATES_TO_SCORE = 40
 UA = {"User-Agent": "TeklpBot/2.0 (+https://github.com/Surush0098/Teklp)"}
 
@@ -57,27 +59,55 @@ PROFILE = """
 - API رایگان یا ارزان مدل‌های زبانی و روترها (مثل Nvidia, Cloudflare Workers AI, 9Router, OmniRoute) و مدل‌های رایگان/متن‌باز جدید
 - پروژه‌های متن‌باز کاربردی گیت‌هاب برای توسعه‌دهنده‌ها، مخصوصاً ابزارهایی که یک کار واقعی را ساده/خودکار می‌کنند
 - مهارت‌های طراحی UI/UX برای ایجنت‌ها، کامپوننت‌های آماده، افکت‌های بصری وب (Liquid Glass، انیمیشن، Three.js) و دیزاین‌سیستم‌ها
-- هوش مصنوعی لوکال: مدل‌های کوچک/آفلاین، Whisper و تبدیل گفتار فارسی، OCR فارسی، تولید عکس/ویدیو/صدای لوکال، ComfyUI
-- ابزارهای فارسی و ایرانی برای توسعه‌دهنده‌ها: تقویم شمسی، فونت/آیکون فارسی، دیتاست ایران، MCP سرویس‌های ایرانی
-- ابزار ساخت بازی و وب‌اپ با AI، افزونه کروم، اتوماسیون تلگرام/واتس‌اپ، سلف‌هاست و هاست رایگان
+- هوش مصنوعی لوکال: مدل‌های کوچک/آفلاین، Whisper، OCR، تولید عکس/ویدیو/صدای لوکال، ComfyUI
+- ابزار ساخت بازی و وب‌اپ با AI، افزونه کروم، اتوماسیون، سلف‌هاست و هاست رایگان
 - ترفندهای کم‌کردن مصرف توکن و هزینه ایجنت‌ها، حافظه ایجنت، مهندسی معکوس با AI
 
-علاقه ندارد / رد کن:
+علاقه ندارد / رد کن (امتیاز حداکثر ۳):
+- هر منبع، سایت، پروژه یا نویسنده ایرانی یا فارسی‌زبان و هر پروژه مخصوص ایران/فارسی؛ صاحب کانال صریحاً هیچ منبع ایرانی نمی‌خواهد
 - خبر عمومی تکنولوژی، گوشی، خودرو، سیاست، سرگرمی، جوک، VPN و دور زدن فیلترینگ
-- معرفی‌های تبلیغاتی بدون ابزار/لینک قابل استفاده، دوره‌های پولی، خبر جذب سرمایه بدون محصول قابل تست
-- مقالات آموزشی عمومی و تکراری (مثل «چطور پایتون یاد بگیریم»)
+- مقاله علمی/پژوهشی (paper، بنچمارک دانشگاهی)، مقاله وبلاگی و آموزشی عمومی، آموزش قدم‌به‌قدم (tutorial)
+- جیل‌بریک و دور زدن محدودیت مدل‌ها (jailbreak، system prompt لیک‌شده)
+- معرفی محصول استارتاپی عمومی و لانچ‌های Product Hunt، معرفی تبلیغاتی بدون ابزار/لینک قابل استفاده، دوره پولی، خبر جذب سرمایه
+فقط چیزی امتیاز بالا می‌گیرد که همین امروز بتواند نصب/تست/استفاده کند: اسکیل یا MCP یا پلاگین ایجنت، API رایگان، ریپوی متن‌باز کاربردی، کامپوننت/اسکیل طراحی UI، مدل یا ابزار لوکال، ابزار ساخت بازی.
 """
 
 KEYWORDS = [
-    "ai agent", "agent", "claude", "codex", "cursor", "mcp", "skill", "llm",
-    "open source", "open-source", "github", "api", "free", "local", "offline",
-    "whisper", "ocr", "ui", "ux", "design", "three.js", "webgl", "react",
-    "chrome extension", "telegram", "automation", "self-host", "self host",
-    "persian", "farsi", "iran", "token", "prompt", "rag", "embedding",
-    "voice", "video", "image generation", "game", "developer tool", "devtool",
-    "cli", "workflow", "browser", "scrap", "crawl", "model", "gemini", "qwen",
-    "deepseek", "ollama", "comfyui", "hugging face", "fine-tun", "dataset",
+    "ai agent", "claude code", "codex", "cursor", "antigravity", "mcp",
+    "agent skill", "skills for", "llm api", "free api", "api router",
+    "open source", "open-source", "self-host", "local llm", "ollama",
+    "whisper", "comfyui", "ui component", "design system", "three.js",
+    "chrome extension", "game engine", "game dev", "developer tool",
+    "coding agent", "token", "rag", "embedding", "voice cloning",
+    "text-to-speech", "image generation", "video generation", "automation",
+    "workflow", "cli tool", "browser agent", "computer use", "fine-tun",
 ]
+
+# Hard block: no Iranian sources/projects at all (Soroush, 2026-12-26).
+IRANIAN_DOMAINS = (
+    "zoomit.ir", "digiato.com", "aparat.com", "virgool.io", "cafebazaar.ir",
+    "myket.ir", "snapp.ir", "divar.ir", "torob.com", "kavenegar.com",
+)
+IRANIAN_MARKERS = (
+    "iran", "iranian", "persian", "farsi", "tehran", "ایران", "فارسی",
+    "تهران", "شمسی", "جلالی",
+)
+PERSIAN_SCRIPT = re.compile(r"[\u0600-\u06FF]")
+
+
+def is_iranian(item):
+    url = (item.get("url") or "").lower()
+    host = re.sub(r"^https?://", "", url).split("/")[0]
+    if host.endswith(".ir") or any(host == d or host.endswith("." + d)
+                                   for d in IRANIAN_DOMAINS):
+        return True
+    hay = f"{item['title']} {item['desc']} {item.get('extra', '')}".lower()
+    if ".ir/" in hay or ".ir " in hay or hay.rstrip().endswith(".ir"):
+        return True
+    if PERSIAN_SCRIPT.search(hay):
+        return True
+    return any(re.search(rf"\b{m}\b", hay) if m.isascii() else m in hay
+               for m in IRANIAN_MARKERS)
 
 model = None
 if genai is not None and GEMINI_API_KEY:
@@ -132,11 +162,13 @@ def fetch_github():
     """New repos (last 14 days) rising fast in profile topics."""
     since = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y-%m-%d")
     queries = [
-        f"topic:ai-agent created:>{since} stars:>20",
-        f"topic:mcp created:>{since} stars:>20",
-        f"topic:llm created:>{since} stars:>50",
-        f"(claude OR codex OR cursor) skill created:>{since} stars:>20",
-        f"topic:ui-components created:>{since} stars:>20",
+        f"topic:ai-agent fork:false created:>{since} stars:>30",
+        f"topic:mcp fork:false created:>{since} stars:>30",
+        f"(claude-code OR codex OR cursor) (skill OR plugin OR mcp) fork:false created:>{since} stars:>30",
+        f"(free llm api OR api router) fork:false created:>{since} stars:>30",
+        f"topic:ui-components fork:false created:>{since} stars:>30",
+        f"(local llm OR ollama OR whisper OR comfyui) fork:false created:>{since} stars:>50",
+        f"(game engine OR three.js) fork:false created:>{since} stars:>50",
     ]
     headers = {"Accept": "application/vnd.github+json"}
     if GITHUB_TOKEN:
@@ -158,7 +190,7 @@ def fetch_github():
                     "source": "GitHub",
                     "popularity": r.get("stargazers_count", 0),
                     "extra": f"{r.get('stargazers_count', 0)} stars, "
-                             f"language={r.get('language')}, topics={','.join(r.get('topics') or [])}",
+                             f"language={r.get('language')}, topics={','.join(r.get('topics') or [])}, homepage={r.get('homepage') or ''}",
                 })
             time.sleep(2)  # unauthenticated search API: 10 req/min
         except Exception as e:
@@ -169,16 +201,19 @@ def fetch_github():
 def fetch_hackernews():
     items = []
     since = int((datetime.now(timezone.utc) - timedelta(days=3)).timestamp())
-    for q in ["AI agent", "Claude Code", "MCP", "open source LLM", "free API"]:
+    for q in ["Show HN AI agent", "Claude Code", "MCP server", "Show HN open source"]:
         try:
             data = _get(
                 "https://hn.algolia.com/api/v1/search_by_date",
                 params={"query": q, "tags": "story",
-                        "numericFilters": f"created_at_i>{since},points>30",
+                        "numericFilters": f"created_at_i>{since},points>50",
                         "hitsPerPage": 10},
             ).json()
             for h in data.get("hits", []):
                 if not h.get("url"):
+                    continue
+                # News articles slipped through before: only tool posts.
+                if "github.com" not in h["url"] and not h.get("title", "").startswith("Show HN"):
                     continue
                 items.append({
                     "title": h.get("title", ""),
@@ -194,81 +229,13 @@ def fetch_hackernews():
     return items
 
 
-def fetch_devto():
-    items = []
-    for tag in ["ai", "opensource", "webdev", "productivity"]:
-        try:
-            data = _get("https://dev.to/api/articles",
-                        params={"tag": tag, "top": 3, "per_page": 10}).json()
-            for a in data:
-                items.append({
-                    "title": a.get("title", ""),
-                    "url": a.get("url", ""),
-                    "desc": _clean(a.get("description")),
-                    "image": a.get("cover_image") or a.get("social_image"),
-                    "source": "dev.to",
-                    "popularity": a.get("positive_reactions_count", 0),
-                    "extra": f"tags={','.join(a.get('tag_list') or [])}",
-                })
-        except Exception as e:
-            print(f"dev.to fetch error ({tag}): {e}")
-    return items
 
-
-def fetch_producthunt():
-    items = []
-    try:
-        resp = _get("https://www.producthunt.com/feed")
-        feed = feedparser.parse(resp.content)
-        for e in feed.entries[:30]:
-            image = None
-            if getattr(e, "media_content", None):
-                image = e.media_content[0].get("url")
-            if not image:  # PH feed embeds the thumbnail in the summary HTML
-                img = BeautifulSoup(getattr(e, "summary", ""), "html.parser").find("img")
-                if img:
-                    image = img.get("src")
-            items.append({
-                "title": e.title,
-                "url": e.link,
-                "desc": _clean(getattr(e, "summary", "")),
-                "image": image,
-                "source": "Product Hunt",
-                "popularity": 0,
-                "extra": "new product launch",
-            })
-    except Exception as e:
-        print(f"Product Hunt fetch error: {e}")
-    return items
-
-
-def fetch_hf_papers():
-    items = []
-    try:
-        data = _get("https://huggingface.co/api/daily_papers").json()
-        for p in data[:15]:
-            paper = p.get("paper", {})
-            pid = paper.get("id")
-            if not pid:
-                continue
-            items.append({
-                "title": paper.get("title", ""),
-                "url": f"https://huggingface.co/papers/{pid}",
-                "desc": _clean(paper.get("summary")),
-                "image": p.get("thumbnail"),
-                "source": "Hugging Face Papers",
-                "popularity": paper.get("upvotes", 0),
-                "extra": f"{paper.get('upvotes', 0)} upvotes",
-            })
-    except Exception as e:
-        print(f"HF papers fetch error: {e}")
-    return items
 
 
 def fetch_reddit():
     """Best-effort: Reddit often blocks datacenter IPs; failure is fine."""
     items = []
-    for sub in ["LocalLLaMA", "programming"]:
+    for sub in ["LocalLLaMA"]:
         try:
             resp = _get(f"https://www.reddit.com/r/{sub}/top.rss?t=day",
                         timeout=20)
@@ -288,8 +255,7 @@ def fetch_reddit():
     return items
 
 
-FETCHERS = [fetch_github, fetch_hackernews, fetch_devto,
-            fetch_producthunt, fetch_hf_papers, fetch_reddit]
+FETCHERS = [fetch_github, fetch_hackernews, fetch_reddit]
 
 # ---------------------------------------------------------------- history
 
@@ -367,8 +333,8 @@ def send_to_telegram(message, image_url=None, video_url=None):
 # ---------------------------------------------------------------- scoring
 
 def keyword_hits(item):
-    hay = f"{item['title']} {item['desc']} {item['extra']}".lower()
-    return sum(1 for k in KEYWORDS if k in hay)
+    hay = f"{item['title']} {item['desc']} {item['extra']}".lower().replace("-", " ")
+    return sum(1 for k in KEYWORDS if k.replace("-", " ") in hay)
 
 
 def score_batch(items):
@@ -382,12 +348,13 @@ def score_batch(items):
 
 {PROFILE}
 
-معیار امتیاز ۰ تا ۱۰:
-- ۹-۱۰: دقیقاً همان جنس پست‌هایی که ذخیره می‌کند؛ ابزار/اسکیل/API رایگان/پروژه متن‌بازی که همین امروز می‌تواند تست کند
-- ۷-۸: مرتبط و کاربردی، ارزش یک پست را دارد
-- ۵-۶: نیمه‌مرتبط یا تکراری/معمولی
-- زیر ۵: نامرتبط، تبلیغاتی، خبر عمومی یا بدون خروجی قابل استفاده
-سخت‌گیر باش؛ بیشتر گزینه‌ها باید زیر ۷ بگیرند. محبوبیت (ستاره/امتیاز) به‌تنهایی کافی نیست.
+معیار امتیاز ۰ تا ۱۰ (مطلق، نه نسبی بین گزینه‌ها):
+- ۹-۱۰: دقیقاً جنس پست‌های ذخیره‌شده‌اش؛ مثل اسکیل/MCP جدید برای Claude Code یا Codex، API رایگان مدل‌ها، روتر API، ابزار متن‌باز کاربردی که همین امروز تست می‌کند
+- ۸: مرتبط و کاربردی، ارزش یک پست را دارد؛ مثل کامپوننت UI آماده، مدل لوکال جدید، ابزار ساخت بازی
+- ۵-۷: نیمه‌مرتبط، تکراری یا معمولی؛ پست نمی‌شود
+- زیر ۵: نامرتبط، تبلیغاتی، خبر، مقاله، آموزش عمومی یا بدون خروجی قابل استفاده
+- حداکثر ۳: منبع/پروژه ایرانی یا فارسی، مقاله علمی، جیل‌بریک، لانچ استارتاپی عمومی
+خیلی سخت‌گیر باش؛ در یک اجرای معمولی حداکثر یکی دو گزینه باید به ۸ برسند و بیشتر گزینه‌ها زیر ۸ می‌گیرند. محبوبیت (ستاره/امتیاز) به‌تنهایی کافی نیست. اگر شک داری، امتیاز پایین‌تر بده.
 
 گزینه‌ها:
 {listing}
@@ -467,8 +434,13 @@ def main():
             candidates.append(item)
     print(f"Candidates after dedupe: {len(candidates)}")
 
+    # Hard block Iranian sources/projects before any scoring.
+    before = len(candidates)
+    candidates = [c for c in candidates if not is_iranian(c)]
+    if before != len(candidates):
+        print(f"Blocked {before - len(candidates)} Iranian-source items.")
     # Cheap prefilter, then cap what Gemini has to score.
-    candidates = [c for c in candidates if keyword_hits(c) >= 1]
+    candidates = [c for c in candidates if keyword_hits(c) >= 2]
     candidates.sort(key=lambda c: (keyword_hits(c), c["popularity"]), reverse=True)
     candidates = candidates[:MAX_CANDIDATES_TO_SCORE]
     print(f"Candidates to score: {len(candidates)}")
