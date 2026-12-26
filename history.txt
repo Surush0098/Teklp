@@ -2033,3 +2033,7 @@ https://github.com/erfanzar/inferrax|erfanzar/inferrax
 https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f|Revision 0 Is Not an Address: A React Race in Browser Tools
 https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6|I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.
 https://huggingface.co/papers/2612.41229|Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites
+https://github.com/icodehq/icode-dive|icodehq/icode-dive
+https://github.com/EschatiaLabs/localdive|EschatiaLabs/localdive
+https://github.com/starixs/StarDive|starixs/StarDive
+https://github.com/ErikHellman/kiri/|Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview
