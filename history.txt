@@ -1998,3 +1998,14 @@ https://www.zoomit.ir/gadget/473752-weirdest-gadgets-inventions-2026-featured/|�
 https://www.zoomit.ir/laptop/473762-honor-win-h7-2026-launched/|لپ‌تاپ گیمینگ آنر با ظاهر ساده، سخت‌افزار قدرتمند و نمایشگر ۱۸۰ هرتزی معرفی شد
 https://www.zoomit.ir/cryptocurrency/473767-butter-network-exploit-drains-millions/|یک مجوز قدیمی، خسارتی چندمیلیون‌دلاری؛ جزئیات حمله سایبری به «باتر نتورک»
 https://www.zoomit.ir/car/473725-rivian-r2-police-suv-hedfleet/|شاسی‌بلند برقی ریویان با ظاهری متفاوت برای مأموریت‌های پلیسی آماده شد
+https://github.com/lymvista/DeskDive|lymvista/DeskDive
+https://github.com/lozehq/uiux-agent|lozehq/uiux-agent
+https://github.com/vunokfertoas/codex-jailbreak|vunokfertoas/codex-jailbreak
+https://huggingface.co/papers/2612.41450|RSIBench: Can AI Agents Improve Their Own Harnesses?
+https://huggingface.co/papers/2612.35130|MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?
+https://github.com/zeeekh35k/deepseek-pojia|zeeekh35k/deepseek-pojia
+https://github.com/bharinosha/deepseek-harness-pojia|bharinosha/deepseek-harness-pojia
+https://rejigged.app/|Show HN: Rejigged - New Designs from Technic sets you already own
+https://huggingface.co/papers/2612.41084|World2Code: Rethinking the Role of Video Diffusion in Code World Models
+https://huggingface.co/papers/2612.39025|Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work
+https://huggingface.co/papers/2612.34280|Language Models as Observers of Their Own Bias
