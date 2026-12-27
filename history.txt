@@ -2037,3 +2037,5 @@ https://github.com/icodehq/icode-dive|icodehq/icode-dive
 https://github.com/EschatiaLabs/localdive|EschatiaLabs/localdive
 https://github.com/starixs/StarDive|starixs/StarDive
 https://github.com/ErikHellman/kiri/|Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview
+https://github.com/pingdotgg/t3os|pingdotgg/t3os
+https://github.com/saadkamal/opensky|saadkamal/opensky
