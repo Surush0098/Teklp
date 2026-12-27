@@ -2042,3 +2042,8 @@ https://github.com/saadkamal/opensky|saadkamal/opensky
 https://github.com/web-casa/divemakeup|web-casa/divemakeup
 https://github.com/loperdev/wingsuit|loperdev/wingsuit
 https://github.com/RitOnchain/awesome-free-fable|RitOnchain/awesome-free-fable
+https://github.com/walidboulanouar/freefall|walidboulanouar/freefall
+https://github.com/rustyardorg/rustyard|rustyardorg/rustyard
+https://github.com/thom-heinrich/piratecontextprotocol|thom-heinrich/piratecontextprotocol
+https://github.com/Sudhendra/pretrain-index|Sudhendra/pretrain-index
+https://github.com/superdesk-one/superdesk|superdesk-one/superdesk
