@@ -2047,3 +2047,18 @@ https://github.com/rustyardorg/rustyard|rustyardorg/rustyard
 https://github.com/thom-heinrich/piratecontextprotocol|thom-heinrich/piratecontextprotocol
 https://github.com/Sudhendra/pretrain-index|Sudhendra/pretrain-index
 https://github.com/superdesk-one/superdesk|superdesk-one/superdesk
+https://vercel.com/blog/nitro-v3-on-vercel|Nitro v3 on Vercel
+https://developers.googleblog.com/using-decision-models-with-a2ui/|Using decision models with A2UI
+https://t.co/jDmiX7PLKR|https://euvsdisinfo.eu/about/#aaad5def9c9014028bbdba28e341feb7
+https://bsky.app/profile/den.dev/post/3n5msd7nn2s2a|We’ve bootstrapped a whole new site with DSP to keep track of everything that will go into future MCP specs. That way you don’t have to guess, just watch our tr
+https://simonwillison.net/2026/Dec/27/git-repos-static/|Publishing Git repos with a static site generator
+https://simonwillison.net/2026/Dec/25/building-datasette-plugins/|How I build and release Datasette plugins (Datasette Advent Day 25)
+https://bsky.app/profile/sebsto.bsky.social/post/3n5ec5iugjg2g|The official Swift SDK for MCP reaches 1.0 this week. What a huge amount of work since the early days! https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0
+https://simonwillison.net/2026/Dec/27/hn-51072289/|You Can't Force People to Fix Things: An Interview with Colin Percival
+https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/|Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs
+https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/|Self evolving AI in practice: Six emerging enterprise patterns
+https://devdigest.today/goto/6793|⚡️ recall-eval benchmarks whether a coding agent's memory can find the answer Hugging Face's recall-eval has 676 questions over real coding-
+https://bsky.app/profile/synthesisai.bsky.social/post/3n5mrx2corl2i|Awesome open-source AI: Agent Sprite Forge turns one still into 6 animations and a playable 2D game for Claude Code/Codex. Full setup & guide in Telegram: https
+https://bsky.app/profile/sandwichpick.bsky.social/post/3n5ea6mc5dk2d|we're months away from finding out someone made a nuclear football MCP server
+https://github.com/day50-dev/unrefuse|Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals|claude code hit opencode plugin refusals show switches when
+https://github.com/ollama/ollama/releases/tag/v0.40.26|v0.40.26|1.0 1.5 16640 20595 20728 20733 20763 20855 api arguments authentication back beaudevcode before cache call calling changed chat claude clearer client cloud code completions
