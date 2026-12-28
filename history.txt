@@ -2078,3 +2078,10 @@ https://heikoluxenhofer.dev/blog/secure-mcp-server/|Securing .NET MCP Servers: A
 https://github.com/naveenpeng/pyxel-edit|naveenpeng/pyxel-edit
 https://bsky.app/profile/cyanheads.bsky.social/post/3n5ghagpdyf2r|wake the GPU box from your agent without getting off the couch. wakeonlan-mcp-server sends the magic packet to a named host and waits until SSH answers. runs on|agent answers. box couch. cyanheads from getting github.com gpu homelab host lan magic mcp named off packet runs selfhosted sends source. ssh until waits wake
 https://github.com/qybaihe/skyphone|qybaihe/skyphone|android chatgpt cli commands computer-use engine executes over phone qybaihe real realtime rust screen single-binary skydive skyphone streams talk text time. voice webrtc
+https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/|Vague prompts are holding your AI coding agent back, new benchmark shows
+https://github.com/DKSus17/Suspect|DKSus17/Suspect
+https://github.com/yildizalexis/gamemaker-enterprise|yildizalexis/gamemaker-enterprise
+https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/|AI agents and AI-assisted peer reviews are standardizing statistical methods across science
+https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/|Google will ban AI agents from accessing its ad manager platforms starting in January 2027
+https://hackernoon.com/mcp-vs-cli-for-ai-agents-what-70-claude-code-runs-actually-showed|MCP vs. CLI for AI Agents: What 70 Claude Code Runs Actually Showed | HackerNoon|actually agent agents claude cli code cost failure hackernoon it. mcp measuring modes overhead plus rate runs server showed success token vs. what when worth
+https://hackernoon.com/claudemd-skill-subagent-or-prompt-i-gave-claude-the-same-rules-6-ways-and-measured|CLAUDE.md, Skill, Subagent or Prompt? I Gave Claude the Same Rules 6 Ways and Measured|always-on claude claude.md claudecode code compliance cost gave measured prompt ran rules same sessions skill subagent tokens. via ways
