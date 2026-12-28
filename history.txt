@@ -2062,3 +2062,15 @@ https://bsky.app/profile/synthesisai.bsky.social/post/3n5mrx2corl2i|Awesome open
 https://bsky.app/profile/sandwichpick.bsky.social/post/3n5ea6mc5dk2d|we're months away from finding out someone made a nuclear football MCP server
 https://github.com/day50-dev/unrefuse|Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals|claude code hit opencode plugin refusals show switches when
 https://github.com/ollama/ollama/releases/tag/v0.40.26|v0.40.26|1.0 1.5 16640 20595 20728 20733 20763 20855 api arguments authentication back beaudevcode before cache call calling changed chat claude clearer client cloud code completions
+https://github.com/MuhammadSadiyev/zllm|zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0
+https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass|GLM 5.4 from Z.ai is now available on Vercel Token Pass
+https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway|Kimi K3.2 Flash now available on AI Gateway
+https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/|Tencent's Hy World 3 turns text or images into editable 3D worlds
+https://paperclip.ing/|Paperclip – The app people use to manage AI agents for work
+https://github.com/xzx34/PaperDraw|xzx34/PaperDraw
+https://github.com/DeployNet552/privategpt|DeployNet552/privategpt
+https://github.com/Softpatchtree70/gb-studio|Softpatchtree70/gb-studio
+https://www.youtube.com/watch?v=py8zXwtUFdo|Free LLM API for Coding | Huggingface AI Setup
+https://www.youtube.com/watch?v=5Cv_iYODaAE|Free LLM API for Coding | Gemini AI Setup
+https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents|Building vgpu, a WebGPU library designed by and for agents|able agent agents api back backwards browser build building built can coding compile degrees designed draw each error few find gpu. gradient had help image.
+https://github.com/ndragun92/gamedev-craft|ndragun92/gamedev-craft|agents. building claude code codex coding compatible development from game gamedev-craft games. guidelines lessons ndragun92 other practical real shipping skills
