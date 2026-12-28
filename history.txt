@@ -2074,3 +2074,7 @@ https://www.youtube.com/watch?v=py8zXwtUFdo|Free LLM API for Coding | Huggingfac
 https://www.youtube.com/watch?v=5Cv_iYODaAE|Free LLM API for Coding | Gemini AI Setup
 https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents|Building vgpu, a WebGPU library designed by and for agents|able agent agents api back backwards browser build building built can coding compile degrees designed draw each error few find gpu. gradient had help image.
 https://github.com/ndragun92/gamedev-craft|ndragun92/gamedev-craft|agents. building claude code codex coding compatible development from game gamedev-craft games. guidelines lessons ndragun92 other practical real shipping skills
+https://heikoluxenhofer.dev/blog/secure-mcp-server/|Securing .NET MCP Servers: API Keys, Microsoft Entra ID, and Agent Governance
+https://github.com/naveenpeng/pyxel-edit|naveenpeng/pyxel-edit
+https://bsky.app/profile/cyanheads.bsky.social/post/3n5ghagpdyf2r|wake the GPU box from your agent without getting off the couch. wakeonlan-mcp-server sends the magic packet to a named host and waits until SSH answers. runs on|agent answers. box couch. cyanheads from getting github.com gpu homelab host lan magic mcp named off packet runs selfhosted sends source. ssh until waits wake
+https://github.com/qybaihe/skyphone|qybaihe/skyphone|android chatgpt cli commands computer-use engine executes over phone qybaihe real realtime rust screen single-binary skydive skyphone streams talk text time. voice webrtc
