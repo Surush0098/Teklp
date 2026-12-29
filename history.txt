@@ -2100,3 +2100,11 @@ https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-t
 https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/|OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser
 https://devdigest.today/goto/6799|⚡️ An agent skill migrates .NET apps to Microsoft.Data.SqlClient and Encrypt=Strict Microsoft's dotnet-sqlclient-upgrade skill moves apps of|after agent apps before connection default. dotnet-sqlclient-upgrade encrypt encryption fail flags free microsoft microsoft.data.sqlclient migrates moves net now off once runs skill strict strings subscribe
 https://github.com/paipiange2/ai-minigame-publisher|paipiange2/ai-minigame-publisher|agent ai-minigame-publisher bilibili covering douyin etc. mini-game multi-platform one-click paipiange2 platforms playables publisher roblox skill taptap toy xiaohongshu youtube
+https://github.com/andrew-babo/gflow4ai|andrew-babo/gflow4ai
+https://github.com/OnlyTerp/TerpPilot|OnlyTerp/TerpPilot
+https://github.com/AliSharjeell/BUADive|AliSharjeell/BUADive
+https://github.com/yyexee/dsh-go|yyexee/dsh-go
+https://github.com/arkady7173/google-genkit|arkady7173/google-genkit
+https://github.com/opencacheslow1987/anythingllm|opencacheslow1987/anythingllm
+https://kantiai.com/|Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model|184 254 254kb 259 5.4 678 878 allocation both bytes c99 can clean coming commonly constantly cpu-only days. dictionary engine excited extremely free have high
+https://github.com/sherwinvishesh/bungee|sherwinvishesh/bungee|agent apps back. bungee can desktop done job open-source rewind. say sherwinvishesh snap watch
