@@ -2085,3 +2085,10 @@ https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing
 https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/|Google will ban AI agents from accessing its ad manager platforms starting in January 2027
 https://hackernoon.com/mcp-vs-cli-for-ai-agents-what-70-claude-code-runs-actually-showed|MCP vs. CLI for AI Agents: What 70 Claude Code Runs Actually Showed | HackerNoon|actually agent agents claude cli code cost failure hackernoon it. mcp measuring modes overhead plus rate runs server showed success token vs. what when worth
 https://hackernoon.com/claudemd-skill-subagent-or-prompt-i-gave-claude-the-same-rules-6-ways-and-measured|CLAUDE.md, Skill, Subagent or Prompt? I Gave Claude the Same Rules 6 Ways and Measured|always-on claude claude.md claudecode code compliance cost gave measured prompt ran rules same sessions skill subagent tokens. via ways
+https://bsky.app/profile/dethklawminiatures.bsky.social/post/3n5qbie5tos2b|Saw a Plasticity + MCP server video and I got triggered
+https://github.com/Martha-dev-2745/griptape|Martha-dev-2745/griptape
+https://github.com/Joeabisamra/untitled-boxing-game-script|Joeabisamra/untitled-boxing-game-script
+https://github.com/yassin21267dc/roblox-game-copier|yassin21267dc/roblox-game-copier
+https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/|Users could be liable for what AI agents do, even when they have little control over them
+https://bsky.app/profile/sesh.codes/post/3n5gmcklwhr2a|Found a good agent skill? Paste the link. Sesh gives it to every session in a profile, on every machine, whichever agent you use. https://sesh.codes|agent every found gives good https link. machine paste profile sesh sesh.codes session skill use. whichever
+https://github.com/nugroho-jose/mcp-hub|nugroho-jose/mcp-hub|clients connects context desktop from hub local manages mcp mcp-hub nugroho-jose one protocol servers their tools window.
