@@ -2108,3 +2108,12 @@ https://github.com/arkady7173/google-genkit|arkady7173/google-genkit
 https://github.com/opencacheslow1987/anythingllm|opencacheslow1987/anythingllm
 https://kantiai.com/|Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model|184 254 254kb 259 5.4 678 878 allocation both bytes c99 can clean coming commonly constantly cpu-only days. dictionary engine excited extremely free have high
 https://github.com/sherwinvishesh/bungee|sherwinvishesh/bungee|agent apps back. bungee can desktop done job open-source rewind. say sherwinvishesh snap watch
+https://github.com/pallavih1987/enchanted-llm|pallavih1987/enchanted-llm
+https://github.com/colombo-77/trapman|Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX
+https://github.com/nyosegawa/muse-talk|nyosegawa/muse-talk
+https://github.com/zidhuship/silvex|zidhuship/silvex
+https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/|Hackers exploit critical RCE flaw in ByteDance AI agent
+https://osp.io/en|Open Source Pie – Discovering new, interesting and useful free open source software and hardware – a place for IT enthusiasts to find, use and share open source
+https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/|Datasette video advent calendar retrospective
+https://devdigest.today/goto/6772|⚡️ Qwen4-35B-A3B: 3.8B active parameters and a 1M-token context Qwen4-35B-A3B is an Apache-2.0 multimodal MoE model with about 3.8B active p|1m-token 3.8b about active apache-2.0 attention context day deltanet design free from gated hybrid llama.cpp moe multimodal now one. parameters plus qwen4-35b-a3b sparse subscribe supported
+https://github.com/realMatthewhsu/folkbench-mcp|realMatthewhsu/folkbench-mcp|api claude code codex cursor folkbench folkbench-mcp gemini gpt mcp realmatthewhsu server token
