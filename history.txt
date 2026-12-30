@@ -2117,3 +2117,7 @@ https://osp.io/en|Open Source Pie – Discovering new, interesting and useful fr
 https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/|Datasette video advent calendar retrospective
 https://devdigest.today/goto/6772|⚡️ Qwen4-35B-A3B: 3.8B active parameters and a 1M-token context Qwen4-35B-A3B is an Apache-2.0 multimodal MoE model with about 3.8B active p|1m-token 3.8b about active apache-2.0 attention context day deltanet design free from gated hybrid llama.cpp moe multimodal now one. parameters plus qwen4-35b-a3b sparse subscribe supported
 https://github.com/realMatthewhsu/folkbench-mcp|realMatthewhsu/folkbench-mcp|api claude code codex cursor folkbench folkbench-mcp gemini gpt mcp realmatthewhsu server token
+https://github.com/cayden970207/nb3-pixel-scene-craft|cayden970207/nb3-pixel-scene-craft
+https://linuxundich.de/darktable-5-8-filmsimulation-mcp/|Darktable 5.8: Filmsimulation und MCP-Server für KI-Agenten
+https://bsky.app/profile/iamkahanikaar.me/post/3n5sxw6nj3l24|New in GetClauseApp: an MCP server. Ask Claude Code or Cursor for your app's privacy policy. It reads your code, sends us only the answers, and saves a draft. Y|answers ask bluesky campaign claude code cursor developers draft. getclauseapp https indiedev mcp mcp-launch new only policy. press privacy publish. reads saves sends server. utm
+https://github.com/AgentlyLabs/OpenFactory|AgentlyLabs/OpenFactory|agentlylabs already another builds claude code codex connect decisions. factories for. grok make more one openfactory pay plans reviews running standard terminal
