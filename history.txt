@@ -2136,3 +2136,4 @@ https://github.com/lusor-ai/phone-cli|lusor-ai/phone-cli|27+ androids command co
 https://silentstars.dev/projects/gqy20--trumanworld/|TrumanWorld · SilentStars
 https://apievangelist.com/2026/12/16/due-diligence-on-a-vendor-s-mcp-server/|Due Diligence on a Vendor's MCP Server
 https://github.com/Bndrwe/bob|Bndrwe/bob|agents. bndrwe bob dependencies. engine file lighting modeling one rendering small
+https://github.com/PycKamil/skyfall|PycKamil/skyfall|actions agent ai. apple cloud. computer-use core data gemma local-first macos powered proposes pyckamil screen sending skyfall understands without
