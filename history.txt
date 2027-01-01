@@ -2140,3 +2140,6 @@ https://github.com/PycKamil/skyfall|PycKamil/skyfall|actions agent ai. apple clo
 https://github.com/lusor-ai/blood-phone|lusor-ai/blood-phone
 https://simonwillison.net/2026/Dec/31/unkernel/|unkernel
 https://github.com/farrashaykar/not-just-x|farrashaykar/not-just-x|anti-slop beta detects english every facts farrashaykar french. frontier habits humanizer indonesian japanese keeps korean machine-made mandarin medium not-just-x required. skill voice.
+https://github.com/ksjhk/kashijie-xianyu-tool|ksjhk/kashijie-xianyu-tool
+https://bsky.app/profile/duncanfaulkner.bsky.social/post/3n5v4mzyymo2s|NgBracket now has a free agent skill for Claude Code and other tools that read Agent Skills. It gives the tool each pack's selectors and inputs, generated from |accessibility account agent agent-skill claude code components each free from generated gives has inputs mit needed. ngbracket ngbracket.com now on. other pack plus read rely
+https://github.com/oy-ai/konyok|oy-ai/konyok|apple batching continuous engine gguf inference konyok llama.cpp local macs more mtp. openai-compatible oy-ai parallel requests. rust server silicon. than
