@@ -2152,3 +2152,8 @@ https://bsky.app/profile/wikitd.bsky.social/post/3n62udhtxs223|🎮 New on WikiT
 https://simonwillison.net/2027/Jan/1/2026-in-llms/|2026 in LLMs: The year of tools in a loop
 https://bsky.app/profile/weijiang06.bsky.social/post/3n63q54xjvv2d|AI + Education doesn't have to be closed-source or expensive. Here are 8 open-source GitHub projects (MIT / Apache 2.0) for building interactive classrooms, mat
 https://simonwillison.net/2027/Jan/2/trivial/|No more trivial problems
+https://www.metabase.com/blog/mcp-tool-design-lessons|Rebuilding the Metabase MCP Server: Lessons for MCP Tool Design
+https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/|China's proposed AI law would protect open-source developers from liability
+https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/|OpenAI reportedly lets AI agents research math and computer science without fixed goals
+https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/|Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks
+https://github.com/KinGao294/voicedive|KinGao294/voicedive|2mb agent agents all chatgpt feishu hr. kingao294 mac macos open-source openai pennies pro skydive swift token voice-control voicedive wechat
